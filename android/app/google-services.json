@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "413750519040",
+    "project_id": "wisd-app",
+    "storage_bucket": "wisd-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:413750519040:android:fe5e06c5a2751c1b3f7fe5",
+        "android_client_info": {
+          "package_name": "com.example.wisd_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXZbqomWpSu2uHowh4J3vne4bVHadUM2U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
